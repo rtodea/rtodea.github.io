@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Robert Todea</title>
+<meta name="description" content="Robert Todea, software engineer. Talks, writing and code.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Robert Todea">
+<meta property="og:description" content="Software engineer. Talks, writing and code.">
+<meta property="og:url" content="https://rtodea.github.io/">
+<link rel="canonical" href="https://rtodea.github.io/">
+<link rel="me" href="https://github.com/rtodea">
+<link rel="me" href="https://www.linkedin.com/in/robert-todea-0bbb17a6/">
+<style>
+  :root {
+    --paper: #fbf9f4;
+    --ink: #1d1b18;
+    --muted: #6b655c;
+    --rule: #ddd6c9;
+    --accent: #8a2b1c;
+    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #16150f;
+      --ink: #ece7dc;
+      --muted: #a29b8d;
+      --rule: #34312a;
+      --accent: #e39b86;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--serif);
+    font-size: 1.125rem;
+    line-height: 1.6;
+    text-rendering: optimizeLegibility;
+  }
+  .page { max-width: 42rem; margin: 0 auto; padding: 4.5rem 1.5rem 3rem; }
+  h1 { font-size: 2.6rem; line-height: 1.1; font-weight: 500; letter-spacing: -0.01em; margin: 0 0 1.5rem; }
+  h2 {
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--rule);
+  }
+  p { margin: 0 0 1rem; }
+  .lede { font-size: 1.3rem; line-height: 1.5; }
+  section { margin-top: 3.5rem; }
+  a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+  a:hover, a:focus-visible { color: var(--accent); }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  code { font-family: var(--mono); font-size: 0.88em; }
+  ol.entries { list-style: none; margin: 0; padding: 0; }
+  ol.entries li { display: grid; grid-template-columns: 7.5rem 1fr; column-gap: 1.25rem; padding: 0.7rem 0; }
+  ol.entries li + li { border-top: 1px dotted var(--rule); }
+  .when { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); padding-top: 0.42rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .what { min-width: 0; }
+  .title { display: block; }
+  .meta { display: block; font-size: 0.95rem; color: var(--muted); }
+  .meta a { color: var(--muted); }
+  .meta a:hover, .meta a:focus-visible { color: var(--accent); }
+  .links { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.4rem 1.75rem; }
+  footer { margin-top: 4.5rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+  footer a { color: var(--muted); }
+  @media (max-width: 34rem) {
+    .page { padding-top: 3rem; }
+    h1 { font-size: 2.1rem; }
+    .lede { font-size: 1.18rem; }
+    ol.entries li { grid-template-columns: 1fr; }
+    .when { padding-top: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <h1>Robert Todea</h1>
+  <p class="lede">Software engineer. An index of talks, writing and code.</p>
+</header>
+
+<main>
+
+<section aria-labelledby="speaking">
+  <h2 id="speaking">Speaking</h2>
+  <ol class="entries">
+    <li>
+      <span class="when">29 Apr 2026</span>
+      <span class="what">
+        <span class="title">Moving Pictures, Fixed Standards: The Evolution of the <code>&lt;video&gt;</code> Tag</span>
+        <span class="meta">tim.js #106 · <a href="https://timjs.ro/meetups/past/345966f9-4e41-4977-a109-32f5c25a12e0/">meetup and recording</a> · <a href="https://github.com/rtodea/streaming-101/blob/master/slides/streaming-101.pdf">slides</a></span>
+      </span>
+    </li>
+    <li>
+      <span class="when">15 May 2024</span>
+      <span class="what">
+        <span class="title">Introduction to WebRTC</span>
+        <span class="meta">tim.js #87 · <a href="https://timjs.ro/meetups/past/300652660/">meetup and recording</a> (in Romanian)</span>
+      </span>
+    </li>
+    <li>
+      <span class="when">31 Jan 2024</span>
+      <span class="what">
+        <span class="title">WebXR: A Hands-on Introduction to VR Development</span>
+        <span class="meta">tim.js #83 · <a href="https://timjs.ro/meetups/past/298561050/">meetup</a> · <a href="https://docs.google.com/presentation/d/1zMP-j9KlDnHo9HYBkpr8RSJb_bKkzdMY3m8pkoF0Rlw/edit?usp=sharing">slides</a></span>
+      </span>
+    </li>
+    <li>
+      <span class="when">14 Jun 2023</span>
+      <span class="what">
+        <span class="title">FE testing in Storybook</span>
+        <span class="meta">tim.js #79, lightning talk · <a href="https://timjs.ro/meetups/past/293904319/">meetup</a></span>
+      </span>
+    </li>
+    <li>
+      <span class="when">15 Feb 2023</span>
+      <span class="what">
+        <span class="title">Component Driven Development with Storybook</span>
+        <span class="meta">tim.js #76 · <a href="https://timjs.ro/meetups/past/291513659/">meetup</a></span>
+      </span>
+    </li>
+    <li>
+      <span class="when">21 Sep 2022</span>
+      <span class="what">
+        <span class="title">AB Testing Single Page Apps</span>
+        <span class="meta">tim.js #72 · <a href="https://timjs.ro/meetups/past/288473116/">meetup and recording</a> (in Romanian)</span>
+      </span>
+    </li>
+    <li>
+      <span class="when">31 Jan 2018</span>
+      <span class="what">
+        <span class="title">From Angular to NativeScript</span>
+        <span class="meta">tim.js #45 · <a href="https://timjs.ro/meetups/past/247079866/">meetup</a></span>
+      </span>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="writing">
+  <h2 id="writing">Writing</h2>
+  <ol class="entries">
+    <li>
+      <span class="when">Jan 2026</span>
+      <span class="what">
+        <span class="title"><a href="https://rtodea.github.io/weblog/understanding-the-p-value">Understanding the p-Value</a></span>
+        <span class="meta">An interactive explanation, with a coin you can toss.</span>
+      </span>
+    </li>
+  </ol>
+  <p class="meta" style="margin-top:1rem">More on the <a href="https://rtodea.github.io/weblog/">weblog</a>: notes with code that runs.</p>
+</section>
+
+<section aria-labelledby="code">
+  <h2 id="code">Code</h2>
+  <ol class="entries">
+    <li>
+      <span class="when">2026</span>
+      <span class="what">
+        <span class="title"><a href="https://github.com/rtodea/streaming-101">streaming-101</a></span>
+        <span class="meta">A complete video streaming stack for a meetup demo: upload, live camera, a presenter dashboard. The companion to the <code>&lt;video&gt;</code> talk.</span>
+      </span>
+    </li>
+    <li>
+      <span class="when">2026</span>
+      <span class="what">
+        <span class="title"><a href="https://github.com/rtodea/evaluare-nationala-cl-8-2026">evaluare-nationala-cl-8-2026</a></span>
+        <span class="meta">Romania's 2026 national mathematics exam for grade 8, with complete step-by-step solutions, typeset in LaTeX and TikZ.</span>
+      </span>
+    </li>
+    <li>
+      <span class="when">2024–2025</span>
+      <span class="what">
+        <span class="title"><a href="https://github.com/rtodea/aoc-2024-clj">aoc-2024-clj</a></span>
+        <span class="meta">Advent of Code in Clojure, with notes on the solutions.</span>
+      </span>
+    </li>
+    <li>
+      <span class="when">2025–2026</span>
+      <span class="what">
+        <span class="title"><a href="https://github.com/rtodea/weblog">weblog</a></span>
+        <span class="meta">The source of the weblog, built with Observable Framework.</span>
+      </span>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="elsewhere">
+  <h2 id="elsewhere">Elsewhere</h2>
+  <ul class="links">
+    <li><a rel="me" href="https://github.com/rtodea">GitHub</a></li>
+    <li><a rel="me" href="https://www.linkedin.com/in/robert-todea-0bbb17a6/">LinkedIn</a></li>
+    <li><a href="https://timjs.ro/">tim.js</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>Plain HTML, no scripts, no trackers. <a href="https://github.com/rtodea/rtodea.github.io">Source</a>. Last updated 12 December 2026.</p>
+</footer>
+
+</div>
+</body>
+</html>
